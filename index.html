@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fi">
+    <head>
+        <meta charset="UTF-8">
+        <title>Kijautuminen</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="container">
+            <div id="login-box">
+              <h2>Kirjaudu</h2>
+              <input type="text" id="login-username" placeholder="Käyttäjänimi">
+              <input type="password" id="login-password" placeholder="Salasana">
+              <button id="login-btn">Kirjaudu</button>
+              <div class="toggle" onclick="showRegister()">Ei tunnusta? Rekisteroidu</div>
+        </div>
+        <div id="register-box" class="hidden">
+            <h2>Rekisteröidu</h2>
+            <input type="text" id="register-username" placeholder="Käyttäjänimi">
+            <input type="password" id="register-password" placeholder="Salasana">
+            <button id="register-btn">Luo tunnus</button>
+            <div class="toggle" onclick="showLogin()">Löytyykö tunnus? Kirjaudu</div>
+        </div>
+        <script src="index.js"></script>
+    </body>
+</html>
